@@ -1,6 +1,6 @@
 import { ChatAnthropic } from "@langchain/anthropic";
 
-const model = new ChatAnthropic({ model: "claude-3-7-sonnet-20250219" });
+const model = new ChatAnthropic({ model: "claude-sonnet-5-5" });
 
 /** One sentence for the ticket list: what the customer wants. */
 export async function summarize(text: string): Promise<string> {
