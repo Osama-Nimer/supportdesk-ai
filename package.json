@@ -1,0 +1,19 @@
+{
+  "name": "supportdesk-ai",
+  "private": true,
+  "type": "module",
+  "description": "AI helpers for a customer support desk: ticket triage, summaries, translation and reply drafts.",
+  "scripts": {
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "4.0.129",
+    "@langchain/anthropic": "1.6.7",
+    "@langchain/core": "1.5.2",
+    "@langchain/openai": "1.8.6",
+    "ai": "7.1.0"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2"
+  }
+}
